@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "soulsmod",
+  "version": "${version}",
+  "name": "Souls Mod",
+  "description": "Counts souls for mobs killed by players and adds a jigsaw dungeon structure.",
+  "authors": ["Souls Mod"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.soulsmod.SoulsMod"]
+  },
+  "mixins": ["soulsmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric": "*",
+    "minecraft": "1.16.x",
+    "java": ">=8"
+  }
+}
