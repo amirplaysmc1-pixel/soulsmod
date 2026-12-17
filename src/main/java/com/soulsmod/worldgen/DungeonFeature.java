@@ -81,7 +81,7 @@ public class DungeonFeature extends StructureFeature<DungeonFeatureConfig> {
             }
 
             // 2. Template pools are data-driven, so look the pool up in the dynamic registry.
-            final StructurePool pool = registryManager.get(Registry.STRUCTURE_POOL_ELEMENT_KEY).get(config.getStartPool());
+            final StructurePool pool = registryManager.get(Registry.TEMPLATE_POOL_WORLDGEN).get(config.getStartPool());
             if (pool == null) {
                 if (!warnedMissingPool) {
                     warnedMissingPool = true;
